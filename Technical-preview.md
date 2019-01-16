@@ -12,5 +12,3 @@ Script perform following stuff:
 Some of above described actions are not executed automatically but can be fired by changing input parameters, for more info see section Deployment
 
 All important info also included in script header, containing also some short update history.
-
-![Screenshot](img/database%20backup%20retention.png)
