@@ -13,3 +13,4 @@ Some of above described actions are not executed automatically but can be fired 
 
 All important info also included in script header, containing also some short update history.
 
+![deployment script header](img/deployment%20script%20header.png)
